@@ -1,0 +1,9 @@
+import 'package:flutter/material.dart';
+
+abstract final class AppColors {
+  static const gold = Color(0xffE2BE7F);
+  static const black = Color(0xff212121);
+  static const white = Colors.white;
+
+  static const gray = Color(0xff707070);
+}
